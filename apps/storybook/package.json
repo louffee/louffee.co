@@ -28,7 +28,7 @@
     "tailwind-merge": "^2.2.1"
   },
   "devDependencies": {
-    "@babel/core": "^7",
+    "@babel/core": "^8.0.0",
     "@storybook/addon-actions": "^8",
     "@storybook/addon-designs": "^8",
     "@storybook/addon-docs": "^8",
